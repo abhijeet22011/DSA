@@ -40,6 +40,7 @@ Consistency is key 💪
 | [0148-sort-list](https://github.com/abhijeet22011/DSA/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhijeet22011/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/abhijeet22011/DSA/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/abhijeet22011/DSA/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/abhijeet22011/DSA/tree/master/0541-reverse-string-ii) |
 ## Sorting
 |  |
@@ -57,6 +58,7 @@ Consistency is key 💪
 | [0125-valid-palindrome](https://github.com/abhijeet22011/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/abhijeet22011/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/abhijeet22011/DSA/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/abhijeet22011/DSA/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/abhijeet22011/DSA/tree/master/0541-reverse-string-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/abhijeet22011/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Stack
@@ -88,4 +90,8 @@ Consistency is key 💪
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/abhijeet22011/DSA/tree/master/0148-sort-list) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/abhijeet22011/DSA/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
