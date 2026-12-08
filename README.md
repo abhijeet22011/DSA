@@ -26,6 +26,7 @@ Consistency is key 💪
 | ------- |
 | [0088-merge-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhijeet22011/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0485-max-consecutive-ones](https://github.com/abhijeet22011/DSA/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 ## Binary Search
 |  |
