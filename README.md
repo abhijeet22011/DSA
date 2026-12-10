@@ -27,6 +27,7 @@ Consistency is key 💪
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhijeet22011/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/abhijeet22011/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/abhijeet22011/DSA/tree/master/0283-move-zeroes) |
@@ -56,11 +57,13 @@ Consistency is key 💪
 | ------- |
 | [0088-merge-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/abhijeet22011/DSA/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/abhijeet22011/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/abhijeet22011/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
 ## String
@@ -99,6 +102,7 @@ Consistency is key 💪
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/abhijeet22011/DSA/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
 ## Merge Sort
 |  |
 | ------- |
@@ -111,4 +115,12 @@ Consistency is key 💪
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
