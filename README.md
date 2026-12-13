@@ -33,6 +33,7 @@ Consistency is key 💪
 | [0283-move-zeroes](https://github.com/abhijeet22011/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/abhijeet22011/DSA/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0540-single-element-in-a-sorted-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/abhijeet22011/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
 | ------- |
@@ -52,6 +53,7 @@ Consistency is key 💪
 | [0344-reverse-string](https://github.com/abhijeet22011/DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/abhijeet22011/DSA/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/abhijeet22011/DSA/tree/master/0541-reverse-string-ii) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/abhijeet22011/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
 |  |
 | ------- |
@@ -89,6 +91,7 @@ Consistency is key 💪
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/abhijeet22011/DSA/tree/master/0258-add-digits) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/abhijeet22011/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Number Theory
 |  |
 | ------- |
