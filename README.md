@@ -26,6 +26,7 @@ Consistency is key 💪
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/abhijeet22011/DSA/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/abhijeet22011/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhijeet22011/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
@@ -66,6 +67,7 @@ Consistency is key 💪
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/abhijeet22011/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/abhijeet22011/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
@@ -138,4 +140,5 @@ Consistency is key 💪
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/abhijeet22011/DSA/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/abhijeet22011/DSA/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
