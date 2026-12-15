@@ -25,6 +25,7 @@ Consistency is key 💪
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0054-spiral-matrix](https://github.com/abhijeet22011/DSA/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhijeet22011/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
@@ -90,6 +91,7 @@ Consistency is key 💪
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/abhijeet22011/DSA/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/abhijeet22011/DSA/tree/master/0258-add-digits) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhijeet22011/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Number Theory
@@ -132,4 +134,8 @@ Consistency is key 💪
 | [0584-find-customer-referee](https://github.com/abhijeet22011/DSA/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/abhijeet22011/DSA/tree/master/0595-big-countries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/abhijeet22011/DSA/tree/master/1757-recyclable-and-low-fat-products) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/abhijeet22011/DSA/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
