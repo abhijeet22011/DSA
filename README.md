@@ -25,6 +25,7 @@ Consistency is key 💪
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/abhijeet22011/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/abhijeet22011/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/abhijeet22011/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0088-merge-sorted-array) |
@@ -108,6 +109,7 @@ Consistency is key 💪
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/abhijeet22011/DSA/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/abhijeet22011/DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
 ## Merge Sort
@@ -117,6 +119,7 @@ Consistency is key 💪
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/abhijeet22011/DSA/tree/master/0053-maximum-subarray) |
 | [0392-is-subsequence](https://github.com/abhijeet22011/DSA/tree/master/0392-is-subsequence) |
 ## Bit Manipulation
 |  |
