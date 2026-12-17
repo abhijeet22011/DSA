@@ -7,8 +7,8 @@ public:
             int first = nums[i];
             int second = target - first;
             if(mp.find(second) != mp.end()){
-                ans.push_back(i);
                 ans.push_back(mp[second]);
+                ans.push_back(i);
                 break;
             }
             mp[first] = i;
