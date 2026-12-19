@@ -28,6 +28,7 @@ Consistency is key 💪
 | [0015-3sum](https://github.com/abhijeet22011/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/abhijeet22011/DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/abhijeet22011/DSA/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/abhijeet22011/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/abhijeet22011/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/abhijeet22011/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -52,6 +53,7 @@ Consistency is key 💪
 | [0015-3sum](https://github.com/abhijeet22011/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/abhijeet22011/DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/abhijeet22011/DSA/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/abhijeet22011/DSA/tree/master/0125-valid-palindrome) |
 | [0148-sort-list](https://github.com/abhijeet22011/DSA/tree/master/0148-sort-list) |
