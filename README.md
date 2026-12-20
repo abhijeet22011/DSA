@@ -149,6 +149,7 @@ Consistency is key 💪
 | [0511-game-play-analysis-i](https://github.com/abhijeet22011/DSA/tree/master/0511-game-play-analysis-i) |
 | [0584-find-customer-referee](https://github.com/abhijeet22011/DSA/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/abhijeet22011/DSA/tree/master/0595-big-countries) |
+| [0610-triangle-judgement](https://github.com/abhijeet22011/DSA/tree/master/0610-triangle-judgement) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/abhijeet22011/DSA/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/abhijeet22011/DSA/tree/master/1757-recyclable-and-low-fat-products) |
 ## Matrix
