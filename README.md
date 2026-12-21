@@ -42,6 +42,7 @@ Consistency is key 💪
 | [0283-move-zeroes](https://github.com/abhijeet22011/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/abhijeet22011/DSA/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0540-single-element-in-a-sorted-array) |
+| [0645-set-mismatch](https://github.com/abhijeet22011/DSA/tree/master/0645-set-mismatch) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhijeet22011/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
@@ -77,6 +78,7 @@ Consistency is key 💪
 | [0229-majority-element-ii](https://github.com/abhijeet22011/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/abhijeet22011/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/abhijeet22011/DSA/tree/master/0645-set-mismatch) |
 ## Hash Table
 |  |
 | ------- |
@@ -86,6 +88,7 @@ Consistency is key 💪
 | [0229-majority-element-ii](https://github.com/abhijeet22011/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/abhijeet22011/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/abhijeet22011/DSA/tree/master/0645-set-mismatch) |
 ## String
 |  |
 | ------- |
@@ -140,6 +143,7 @@ Consistency is key 💪
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/abhijeet22011/DSA/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
