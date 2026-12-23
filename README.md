@@ -162,6 +162,7 @@ Consistency is key 💪
 | [0595-big-countries](https://github.com/abhijeet22011/DSA/tree/master/0595-big-countries) |
 | [0610-triangle-judgement](https://github.com/abhijeet22011/DSA/tree/master/0610-triangle-judgement) |
 | [1068-product-sales-analysis-i](https://github.com/abhijeet22011/DSA/tree/master/1068-product-sales-analysis-i) |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/abhijeet22011/DSA/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/abhijeet22011/DSA/tree/master/1683-invalid-tweets) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/abhijeet22011/DSA/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/abhijeet22011/DSA/tree/master/1757-recyclable-and-low-fat-products) |
