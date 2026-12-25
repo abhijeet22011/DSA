@@ -29,6 +29,7 @@ Consistency is key 💪
 | [0018-4sum](https://github.com/abhijeet22011/DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/abhijeet22011/DSA/tree/master/0031-next-permutation) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/abhijeet22011/DSA/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/abhijeet22011/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/abhijeet22011/DSA/tree/master/0054-spiral-matrix) |
@@ -49,6 +50,7 @@ Consistency is key 💪
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/abhijeet22011/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/abhijeet22011/DSA/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhijeet22011/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
