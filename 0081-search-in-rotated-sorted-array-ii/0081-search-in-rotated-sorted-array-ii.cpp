@@ -7,7 +7,7 @@ public:
             int mid = low + (high - low) / 2;
             if (nums[mid] == target)
                 return 1;
-            if (nums[low] == nums[mid] && nums[high] == nums[mid]) {
+            else if (nums[low] == nums[mid] && nums[high] == nums[mid]) {
                 low++;
                 high--;
             } else if (nums[low] <= nums[mid]) {
