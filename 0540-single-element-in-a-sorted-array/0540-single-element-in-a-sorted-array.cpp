@@ -1,17 +1,13 @@
 class Solution {
 public:
     int singleNonDuplicate(vector<int>& nums) {
-        int low = 0, high = nums.size() - 1;
-        while (low < high) {
-            int mid = low + (high - low) / 2;
-            if (mid % 2 == 1)
-                mid--; // Ensure mid is even
-            if (nums[mid] == nums[mid + 1]) {
-                low = mid + 2;
-            } else {
-                high = mid;
-            }
+        unordered_map<int, int> mp;
+        for(int num : nums){
+            mp[num]++;
         }
-        return nums[low];
+        for(pair it : mp){
+            if(it.second == 1) return it.first;
+        }
+        return -1;
     }
 };
