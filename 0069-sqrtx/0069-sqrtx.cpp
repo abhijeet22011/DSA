@@ -11,7 +11,7 @@ public:
 
             if (product == target)
                 return mid;
-            if (product > target)
+            else if (product > target)
                 right = mid - 1;
             if (product < target) {
                 ans = mid;
