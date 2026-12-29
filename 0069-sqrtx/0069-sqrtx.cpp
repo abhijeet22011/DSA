@@ -13,7 +13,7 @@ public:
                 return mid;
             else if (product > target)
                 right = mid - 1;
-            if (product < target) {
+            else {
                 ans = mid;
                 left = mid + 1;
             }
