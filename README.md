@@ -57,6 +57,7 @@ Consistency is key 💪
 | [1539-kth-missing-positive-number](https://github.com/abhijeet22011/DSA/tree/master/1539-kth-missing-positive-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhijeet22011/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/abhijeet22011/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/abhijeet22011/DSA/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Binary Search
 |  |
 | ------- |
@@ -116,6 +117,7 @@ Consistency is key 💪
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/abhijeet22011/DSA/tree/master/0645-set-mismatch) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/abhijeet22011/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/abhijeet22011/DSA/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## String
 |  |
 | ------- |
@@ -178,6 +180,7 @@ Consistency is key 💪
 | [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/abhijeet22011/DSA/tree/master/0229-majority-element-ii) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/abhijeet22011/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/abhijeet22011/DSA/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -219,4 +222,5 @@ Consistency is key 💪
 |  |
 | ------- |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/abhijeet22011/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/abhijeet22011/DSA/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 <!---LeetCode Topics End-->
