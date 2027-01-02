@@ -116,6 +116,7 @@ Consistency is key 💪
 | [0242-valid-anagram](https://github.com/abhijeet22011/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/abhijeet22011/DSA/tree/master/0645-set-mismatch) |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhijeet22011/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/abhijeet22011/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/abhijeet22011/DSA/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## String
@@ -127,6 +128,7 @@ Consistency is key 💪
 | [0392-is-subsequence](https://github.com/abhijeet22011/DSA/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/abhijeet22011/DSA/tree/master/0541-reverse-string-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/abhijeet22011/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhijeet22011/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
