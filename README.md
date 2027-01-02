@@ -56,6 +56,7 @@ Consistency is key 💪
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/abhijeet22011/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/abhijeet22011/DSA/tree/master/1539-kth-missing-positive-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhijeet22011/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/abhijeet22011/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 ## Binary Search
 |  |
 | ------- |
@@ -114,6 +115,7 @@ Consistency is key 💪
 | [0242-valid-anagram](https://github.com/abhijeet22011/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/abhijeet22011/DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/abhijeet22011/DSA/tree/master/0645-set-mismatch) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/abhijeet22011/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 ## String
 |  |
 | ------- |
@@ -175,6 +177,7 @@ Consistency is key 💪
 | ------- |
 | [0169-majority-element](https://github.com/abhijeet22011/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/abhijeet22011/DSA/tree/master/0229-majority-element-ii) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/abhijeet22011/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -212,4 +215,8 @@ Consistency is key 💪
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/abhijeet22011/DSA/tree/master/0069-sqrtx) |
+## Greedy
+|  |
+| ------- |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/abhijeet22011/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 <!---LeetCode Topics End-->
